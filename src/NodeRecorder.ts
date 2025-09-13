@@ -58,21 +58,35 @@ class NodeRecorder {
                     width: 854,
                     height: 480,
                     fps: 20,
-                    bitRate: 1000
+                    bitRate: 2000
                 }
             case "medium":
                 return {
                     width: 1280,
                     height: 720,
                     fps: 30,
-                    bitRate: 2000
+                    bitRate: 4000
                 }
             case "high":
                 return {
                     width: 1920,
                     height: 1080,
                     fps: 60,
-                    bitRate: 5000
+                    bitRate: 8000
+                }
+            case "ultra":
+                return {
+                    width: 2560,
+                    height: 1440,
+                    fps: 60,
+                    bitRate: 14000
+                }
+            case "extreme":
+                return {
+                    width: 3840,
+                    height: 2160,
+                    fps: 60,
+                    bitRate: 28000
                 }
         }
     }

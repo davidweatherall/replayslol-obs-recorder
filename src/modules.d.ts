@@ -1,4 +1,4 @@
-type QualityOptions = "high" | "medium" | "low";
+type QualityOptions = "extreme" | "ultra" | "high" | "medium" | "low";
 
 interface RecorderOptions {
     sound: boolean;
